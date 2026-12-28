@@ -8,7 +8,7 @@ public class f5  {
    
     double withdraw() {
         System.out.println("Used to withdraw the money");
-        return 0.0;
+        return 0.05;
     }
 
    
