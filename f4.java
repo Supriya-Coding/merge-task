@@ -7,6 +7,7 @@ public class f4 {
 
     void deposit() {
         System.out.println("Used to deposit the money");
+        System.out.println("Used to deposit a money");
     }
 
    
