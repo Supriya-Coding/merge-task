@@ -7,7 +7,11 @@ public class f1  {
 
     void deposit() {
         System.out.println("Used to deposit the money");
+
         System.out.println("*");
+
+       
+
     }
 
    
